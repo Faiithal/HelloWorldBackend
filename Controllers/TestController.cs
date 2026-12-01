@@ -7,7 +7,7 @@ namespace HelloWorldBackend.Controllers
         public IActionResult Index()
         {
             Console.WriteLine("Test message");
-            return Views();
+            return View();
         }
     }
 }
